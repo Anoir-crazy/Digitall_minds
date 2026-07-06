@@ -1,0 +1,30 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="128" fill="#07111F"/>
+  <path d="M132 340V172H210C260 172 292 205 292 256C292 307 260 340 210 340H132Z" fill="url(#paint0_linear)"/>
+  <path d="M210 213H179V299H210C235 299 250 282 250 256C250 230 235 213 210 213Z" fill="#07111F"/>
+  <path d="M308 340V172H355L394 241L433 172H480V340H434V247L406 297H382L354 247V340H308Z" fill="url(#paint1_linear)"/>
+  <circle cx="389" cy="152" r="18" fill="#34D399"/>
+  <circle cx="119" cy="360" r="14" fill="#F59E0B"/>
+  <path d="M92 118C131 78 186 56 256 56C326 56 381 78 420 118" stroke="url(#paint2_linear)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M420 394C381 434 326 456 256 456C186 456 131 434 92 394" stroke="url(#paint3_linear)" stroke-width="18" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="132" y1="172" x2="292" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="308" y1="172" x2="480" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear" x1="92" y1="56" x2="420" y2="118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear" x1="92" y1="456" x2="420" y2="394" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="0.5" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+</svg>
